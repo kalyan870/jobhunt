@@ -1,5 +1,7 @@
 # Job Hunt Website
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fjobhunt-181717?style=flat-square&logo=github)](https://github.com/kalyan870/jobhunt) [![Primary language](https://img.shields.io/badge/Primary%20language-JavaScript-2563eb?style=flat-square)](https://github.com/kalyan870/jobhunt) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://job-hunt-website-eight.vercel.app/)
+
 A modern and responsive **Job Hunt Web Application** designed to help users discover, explore, and manage job opportunities through a clean and intuitive interface.
 
 ## Live Demo
