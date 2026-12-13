@@ -1,6 +1,6 @@
 # Job Hunt Website
 
-A modern and responsive **Job Hunt Web Application** designed to help users discover, explore, and manage job opportunities through a clean and intuitive interface.
+A responsive job-search interface for browsing, searching, filtering, and reviewing job listings.
 
 ## Live Demo
 
@@ -10,7 +10,7 @@ A modern and responsive **Job Hunt Web Application** designed to help users disc
 
 ## Project Overview
 
-A modern job-search platform focused on providing a simple, organized, and responsive experience for discovering job opportunities.
+The app presents job listings and role details in a compact interface, with search and filtering for quicker discovery.
 
 ### Overview Image
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c946828f-3de1-4ffa-b001-393dd6a938ff" />
