@@ -15,7 +15,7 @@ A responsive job-search interface for browsing, searching, filtering, and review
 The app presents job listings and role details in a compact interface, with search and filtering for quicker discovery.
 
 ### Overview Image
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c946828f-3de1-4ffa-b001-393dd6a938ff" />
+![Live JobHunt dashboard with search filters and current job cards](docs/screenshots/jobhunt-live-listings.webp)
 
 
 <br>
