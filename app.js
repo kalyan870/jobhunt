@@ -44,7 +44,7 @@ async function fetchJobicyJobs() {
                         posted: job.pubDate,
                         source: 'Jobicy',
                         category: categorizeJob(job.jobTitle, job.jobDescription),
-                        remote: mapRemoteType(job.jobType),
+                        remote: 'remote',
                         tags: job.tags || [],
                         logo: job.companyLogo || null,
                     }));
@@ -223,13 +223,6 @@ function mapJobType(type) {
     if (t.includes('freelance')) return 'freelance';
     if (t.includes('intern')) return 'internship';
     return 'full-time';
-}
-
-function mapRemoteType(type) {
-    if (!type) return 'hybrid';
-    const t = type.toLowerCase();
-    if (t.includes('remote')) return 'remote';
-    return 'remote';
 }
 
 function categorizeJob(title, desc) {
