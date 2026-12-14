@@ -45,6 +45,14 @@ test("only HTTPS job application links are retained", () => {
   assert.equal(context.normalizeJob({ url: "not a url" }).url, "#");
 });
 
+test("job types from providers may be arrays", () => {
+  const { context } = loadApp();
+  assert.equal(context.mapJobType(["Full-Time"]), "full-time");
+  assert.equal(context.mapJobType(["Part-Time"]), "part-time");
+  assert.equal(context.mapJobType(["Internship"]), "internship");
+  assert.equal(context.mapJobType(null), "full-time");
+});
+
 test("third-party job fields are escaped and never placed in inline handlers", () => {
   const { context, elements } = loadApp();
   const job = context.normalizeJob({

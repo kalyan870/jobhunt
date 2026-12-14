@@ -5,7 +5,6 @@ const API_SOURCES = [
     { name: 'Remotive', fetch: fetchRemotiveJobs },
     { name: 'Arbeitnow', fetch: fetchArbeitnowJobs },
     { name: 'HackerNews', fetch: fetchHNJobs },
-    { name: 'FindWorkDev', fetch: fetchFindWorkJobs },
 ];
 
 let allJobs = [];
@@ -157,33 +156,6 @@ async function fetchHNJobs() {
     }
 }
 
-async function fetchFindWorkJobs() {
-    try {
-        const resp = await fetch('https://findwork.dev/api/jobs/?order_by=-date_posted&search=software+hardware');
-        if (!resp.ok) return [];
-        const data = await resp.json();
-        return (data.results || []).map(job => normalizeJob({
-            id: `findwork-${job.id}`,
-            title: job.role,
-            company: job.company_name,
-            location: job.location || 'Remote',
-            type: mapJobType(job.employment_type),
-            salary: null,
-            description: stripHtml(job.text || ''),
-            url: job.url || job.apply_url,
-            posted: job.date_posted,
-            source: 'FindWork',
-            category: categorizeJob(job.role, job.text || ''),
-            remote: job.remote ? 'remote' : 'onsite',
-            tags: job.keywords || [],
-            logo: job.logo || null,
-        }));
-    } catch (e) {
-        console.warn('FindWork API error:', e);
-        return [];
-    }
-}
-
 // ===== Helpers =====
 
 function normalizeJob(raw) {
@@ -243,8 +215,9 @@ function isRecentJob(dateStr) {
 }
 
 function mapJobType(type) {
-    if (!type) return 'full-time';
-    const t = type.toLowerCase();
+    const value = Array.isArray(type) ? type.join(' ') : type;
+    if (typeof value !== 'string' || !value.trim()) return 'full-time';
+    const t = value.toLowerCase();
     if (t.includes('part')) return 'part-time';
     if (t.includes('contract')) return 'contract';
     if (t.includes('freelance')) return 'freelance';
