@@ -6,6 +6,11 @@ A responsive job-search interface for browsing, searching, filtering, and review
 
 ## Live Demo
 
+
+![Live screenshot of Job Hunt Website](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://job-hunt-website-eight.vercel.app/)
+
 [View Live Website](https://job-hunt-website-eight.vercel.app/)
 
 ---
