@@ -1,5 +1,13 @@
 # Job Hunt Website
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://job-hunt-website-eight.vercel.app/)
+
+🌐 **Live App:** [https://job-hunt-website-eight.vercel.app/](https://job-hunt-website-eight.vercel.app/)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fjobhunt-181717?style=flat-square&logo=github)](https://github.com/kalyan870/jobhunt) [![Primary language](https://img.shields.io/badge/Primary%20language-JavaScript-2563eb?style=flat-square)](https://github.com/kalyan870/jobhunt) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://job-hunt-website-eight.vercel.app/)
 
 A responsive job-search interface for browsing, searching, filtering, and reviewing job listings.
